@@ -1,0 +1,428 @@
+@charset "UTF-8";
+
+/* General Layout */
+body {
+    font-family: 'Segoe UI', Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+    background: #f8f9fa;
+}
+
+header {
+    background: #d9534f;
+    color: white;
+    padding: 15px;
+    text-align: center;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin: 0 15px;
+}
+
+nav a:hover {
+    text-decoration: underline;
+}
+
+.container {
+    padding: 30px;
+    text-align: center;
+}
+
+/* Banner Section */
+.banner {
+    position: relative;
+    display: inline-block;
+    margin: 20px auto;
+    text-align: center;
+    border-radius: 10px;
+    overflow: hidden;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+    width: 80%;
+}
+
+.banner-img {
+    width: 150%;
+    height: 400px;
+    object-fit: cover;
+}
+
+.banner-text {
+    position: absolute;
+    top: 30%;
+    left: 50%;
+    transform: translate(-50%, -30%);
+    color: white;
+    text-shadow: 2px 2px 6px rgba(0,0,0,0.6);
+}
+
+.banner-text h3 {
+    font-size: 24px;
+    margin-bottom: 10px;
+}
+
+.banner-text p {
+    font-size: 16px;
+}
+
+/* Menu Buttons */
+.menu a {
+    display: inline-block;
+    background: #0275d8;
+    color: white;
+    padding: 10px 20px;
+    margin: 10px;
+    border-radius: 5px;
+    text-decoration: none;
+    transition: 0.3s;
+}
+
+.menu a:hover {
+    background: #025aa5;
+    transform: scale(1.05);
+}
+
+.logout {
+    background: #d9534f !important;
+}
+
+/* Information Sections */
+.info-section, .tips-section {
+    background: white;
+    margin: 30px auto;
+    padding: 20px;
+    border-radius: 10px;
+    width: 80%;
+    text-align: left;
+    box-shadow: 0 3px 8px rgba(0,0,0,0.1);
+}
+
+.info-section h2, .tips-section h2 {
+    color: #d9534f;
+}
+
+.tips-section ul {
+    list-style-type: disc;
+    padding-left: 30px;
+    line-height: 1.8;
+}
+
+/* Footer */
+footer {
+    background: #333;
+    color: #ccc;
+    text-align: center;
+    padding: 10px;
+    margin-top: 40px;
+}
+
+
+/* About page styles */
+
+.about-container {
+    max-width: 900px;
+    margin: 40px auto;
+    background: #fff;
+    padding: 30px 40px;
+    border-radius: 10px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+    text-align: left;
+}
+
+.about-container h2 {
+    color: #d9534f;
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+.about-container p {
+    font-size: 16px;
+    line-height: 1.6;
+    color: #333;
+}
+
+.about-section, .about-team {
+    margin-top: 25px;
+}
+
+.about-section h3,
+.about-team h3 {
+    color: #0275d8;
+    margin-bottom: 10px;
+}
+
+.about-section ul {
+    list-style-type: disc;
+    margin-left: 25px;
+    color: #333;
+}
+
+.about-section li {
+    margin: 5px 0;
+}
+
+/* Donor request styles */
+
+.donor-form-container {
+    max-width: 700px;
+    margin: 40px auto;
+    padding: 30px;
+    background: #fff;
+    border-radius: 10px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+}
+
+.donor-form-container h2 {
+    color: #d9534f;
+    text-align: center;
+    margin-bottom: 25px;
+}
+
+.donor-form label {
+    display: block;
+    font-weight: bold;
+    margin-top: 15px;
+    color: #333;
+}
+
+.donor-form input, 
+.donor-form select, 
+.donor-form textarea {
+    width: 100%;
+    padding: 10px;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+    margin-top: 5px;
+    font-size: 15px;
+}
+
+.btn-submit {
+    width: 100%;
+    padding: 12px;
+    background-color: #d9534f;
+    color: #fff;
+    border: none;
+    border-radius: 6px;
+    font-size: 16px;
+    margin-top: 20px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.btn-submit:hover {
+    background-color: #c9302c;
+}
+
+
+/* succes and error pages styles*/
+
+.message-container {
+    max-width: 600px;
+    margin: 60px auto;
+    text-align: center;
+    background: #fff;
+    padding: 40px;
+    border-radius: 12px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+}
+
+.message-container h2 {
+    margin-bottom: 15px;
+    font-size: 24px;
+}
+
+.message-container.success h2 {
+    color: #28a745;
+}
+
+.message-container.error h2 {
+    color: #dc3545;
+}
+
+.message-container p {
+    color: #555;
+    font-size: 16px;
+    margin-bottom: 25px;
+}
+
+.btn-home {
+    display: inline-block;
+    text-decoration: none;
+    background-color: #d9534f;
+    color: #fff;
+    padding: 10px 20px;
+    border-radius: 6px;
+    transition: 0.3s;
+}
+
+.btn-home:hover {
+    background-color: #c9302c;
+}
+
+
+/* blood request styles */
+
+.form-container {
+  max-width: 600px;
+  margin: 40px auto;
+  background: #fff;
+  padding: 30px;
+  border-radius: 10px;
+  box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+}
+
+h2 {
+  text-align: center;
+  color: #c0392b;
+}
+
+label {
+  font-weight: bold;
+  margin-top: 10px;
+  display: block;
+}
+
+input, select, textarea {
+  width: 100%;
+  padding: 8px;
+  margin-top: 6px;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+}
+
+.btn-submit {
+  background-color: #e74c3c;
+  color: #fff;
+  border: none;
+  padding: 10px;
+  width: 100%;
+  border-radius: 6px;
+  cursor: pointer;
+  margin-top: 15px;
+}
+
+.btn-submit:hover {
+  background-color: #c0392b;
+}
+
+
+/*  Inventory Table  */
+body {
+    font-family: "Poppins", sans-serif;
+    background: #f5f7fa;
+}
+
+.container {
+    width: 90%;
+    max-width: 900px;
+    margin: 40px auto;
+    background: #fff;
+    padding: 25px;
+    border-radius: 10px;
+    box-shadow: 0 3px 10px rgba(0,0,0,0.1);
+}
+
+h2 {
+    text-align: center;
+    color: #c62828;
+    margin-bottom: 20px;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+th, td {
+    padding: 12px;
+    text-align: center;
+    border-bottom: 1px solid #ddd;
+}
+
+th {
+    background-color: #b71c1c;
+    color: #fff;
+}
+
+tr:nth-child(even) {
+    background-color: #f9f9f9;
+}
+
+button {
+    background-color: #c62828;
+    color: #fff;
+    border: none;
+    padding: 6px 12px;
+    border-radius: 6px;
+    font-size: 16px;
+    cursor: pointer;
+}
+
+button:hover {
+    background-color: #8e0000;
+}
+
+/* Contact Styles*/
+
+body {
+    font-family: Arial, sans-serif;
+    background: #f8f9fa;
+    margin: 0;
+    padding: 0;
+}
+
+.contact-container {
+    width: 400px;
+    margin: 60px auto;
+    padding: 30px;
+    background: #fff;
+    box-shadow: 0 0 15px rgba(0,0,0,0.1);
+    border-radius: 10px;
+}
+
+.contact-container h2 {
+    text-align: center;
+    color: #b30000;
+    margin-bottom: 15px;
+}
+
+.contact-container p {
+    text-align: center;
+    color: #666;
+    font-size: 14px;
+}
+
+.contact-form label {
+    display: block;
+    margin-top: 10px;
+    color: #444;
+    font-weight: bold;
+}
+
+.contact-form input, 
+.contact-form textarea {
+    width: 100%;
+    padding: 10px;
+    margin-top: 5px;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+    font-size: 14px;
+}
+
+.contact-form button {
+    width: 100%;
+    background: #b30000;
+    color: white;
+    border: none;
+    padding: 12px;
+    border-radius: 6px;
+    font-size: 15px;
+    margin-top: 15px;
+    cursor: pointer;
+    transition: background 0.3s ease;
+}
+
+.contact-form button:hover {
+    background: #800000;
+}
